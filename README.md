@@ -1,6 +1,6 @@
 # Watch Dogs (2014) — ultrawide FOV fix + centered HUD
 
-![Before / after](screenshot.gif)
+![Before / after](comparison.gif)
 
 Watch Dogs renders **Vert-** at aspect ratios wider than 16:9 with a fixed
 FOV: on a 32:9 monitor it does not show more of the world, it crops the top
